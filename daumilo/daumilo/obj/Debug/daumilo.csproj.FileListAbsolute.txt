@@ -1,0 +1,7 @@
+E:\TH_Laptrinhhuongdoitoung\daumilo\daumilo\bin\Debug\daumilo.exe.config
+E:\TH_Laptrinhhuongdoitoung\daumilo\daumilo\bin\Debug\daumilo.exe
+E:\TH_Laptrinhhuongdoitoung\daumilo\daumilo\bin\Debug\daumilo.pdb
+E:\TH_Laptrinhhuongdoitoung\daumilo\daumilo\obj\Debug\daumilo.csproj.AssemblyReference.cache
+E:\TH_Laptrinhhuongdoitoung\daumilo\daumilo\obj\Debug\daumilo.csproj.CoreCompileInputs.cache
+E:\TH_Laptrinhhuongdoitoung\daumilo\daumilo\obj\Debug\daumilo.exe
+E:\TH_Laptrinhhuongdoitoung\daumilo\daumilo\obj\Debug\daumilo.pdb
