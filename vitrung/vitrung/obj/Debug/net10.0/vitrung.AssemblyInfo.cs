@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("vitrung")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8e26b45281c1652426aeadc6ea61aaaa5b1b62aa")]
 [assembly: System.Reflection.AssemblyProductAttribute("vitrung")]
 [assembly: System.Reflection.AssemblyTitleAttribute("vitrung")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
